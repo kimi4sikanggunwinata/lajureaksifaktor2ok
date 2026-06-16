@@ -1,0 +1,1 @@
+# lajureaksifaktor2ok
